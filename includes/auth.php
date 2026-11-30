@@ -34,10 +34,14 @@ class Auth {
     }
 
     public static function login(string $username, string $password): array {
-        $pdo  = getDB();
-        $stmt = $pdo->prepare("SELECT * FROM admin_users WHERE (username = ? OR email = ?) AND is_active = 1");
-        $stmt->execute([$username, $username]);
-        $user = $stmt->fetch();
+        try {
+            $pdo  = getDB();
+            $stmt = $pdo->prepare("SELECT * FROM admin_users WHERE (username = ? OR email = ?) AND is_active = 1");
+            $stmt->execute([$username, $username]);
+            $user = $stmt->fetch();
+        } catch (Throwable $e) {
+            return ['success' => false, 'error' => 'Database connection error. Please check config/database.php or config/local.php.'];
+        }
 
         if (!$user) {
             return ['success' => false, 'error' => 'Invalid credentials.'];

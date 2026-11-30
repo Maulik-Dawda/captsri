@@ -120,7 +120,7 @@ class TOTP {
     /**
      * Verify a backup code against stored hashes
      */
-    public static function verifyBackupCode(string $code, array $hashedCodes): int|false {
+    public static function verifyBackupCode(string $code, array $hashedCodes) {
         $code = str_replace('-', '', strtolower(trim($code)));
         foreach ($hashedCodes as $index => $hash) {
             if (!empty($hash) && password_verify($code, $hash)) return $index;
