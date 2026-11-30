@@ -40,7 +40,7 @@ class Auth {
             $stmt->execute([$username, $username]);
             $user = $stmt->fetch();
         } catch (Throwable $e) {
-            return ['success' => false, 'error' => 'Database connection error. Please check config/database.php or config/local.php.'];
+            return ['success' => false, 'error' => 'Database error: ' . $e->getMessage()];
         }
 
         if (!$user) {
