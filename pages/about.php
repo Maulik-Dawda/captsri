@@ -27,25 +27,25 @@ require_once '../includes/header.php';
       <!-- Left: Avatar / Image -->
       <div>
         <div style="background:linear-gradient(135deg,var(--secondary) 0%,#4d2d7a 100%);border-radius:var(--radius-xl);aspect-ratio:4/5;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;overflow:hidden;">
-          <!-- decorative radial glow -->
-          <div style="position:absolute;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(109,177,191,.18) 0%,transparent 70%);top:-60px;right:-60px;pointer-events:none;"></div>
-          <div style="width:140px;height:140px;border-radius:50%;background:linear-gradient(135deg,var(--primary) 0%,var(--secondary-light) 100%);border:4px solid rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;font-family:var(--font-serif);font-size:2.8rem;font-weight:700;color:var(--white);margin-bottom:1.5rem;position:relative;z-index:1;">AKS</div>
-          <div style="text-align:center;color:var(--white);position:relative;z-index:1;padding:0 2rem;">
-            <strong style="display:block;font-family:var(--font-serif);font-size:1.4rem;margin-bottom:.3rem;">Capt. A.K. Srivastava</strong>
-            <span style="font-size:.85rem;color:var(--primary-light);letter-spacing:.05em;">Master Mariner &amp; Maritime Arbitrator</span>
+          <img src="<?= asset('images/maritime-advisory.jpg') ?>" alt="Maritime Legal &amp; Arbitration Advisory" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.35;">
+          <div style="position:relative;z-index:1;width:100%;">
+            <div style="width:120px;height:120px;border-radius:50%;background:linear-gradient(135deg,var(--primary) 0%,var(--secondary-light) 100%);border:4px solid rgba(255,255,255,.25);display:flex;align-items:center;justify-content:center;font-family:var(--font-serif);font-size:2.5rem;font-weight:700;color:var(--white);margin:0 auto 1.25rem;">AKS</div>
+            <div style="text-align:center;color:var(--white);padding:0 2rem;">
+              <strong style="display:block;font-family:var(--font-serif);font-size:1.4rem;margin-bottom:.3rem;">Capt. A.K. Srivastava</strong>
+              <span style="font-size:.85rem;color:var(--primary-light);letter-spacing:.05em;">Master Mariner &amp; Maritime Arbitrator</span>
+            </div>
+            <div style="margin-top:2rem;display:flex;flex-direction:column;gap:.5rem;width:100%;padding:0 2rem;">
+              <div style="background:rgba(20,10,38,.75);border:1px solid rgba(109,177,191,.35);border-radius:8px;padding:.6rem 1rem;color:var(--white);font-size:.82rem;display:flex;align-items:center;gap:.6rem;">
+                <span>⚓</span> Master Mariner (FG)
+              </div>
+              <div style="background:rgba(20,10,38,.75);border:1px solid rgba(109,177,191,.35);border-radius:8px;padding:.6rem 1rem;color:var(--white);font-size:.82rem;display:flex;align-items:center;gap:.6rem;">
+                <span>⚖️</span> LMAA / DIAC / ICA Arbitrator
+              </div>
+              <div style="background:rgba(20,10,38,.75);border:1px solid rgba(109,177,191,.35);border-radius:8px;padding:.6rem 1rem;color:var(--white);font-size:.82rem;display:flex;align-items:center;gap:.6rem;">
+                <span>🎓</span> Chartered Arbitrator (CIArb)
+              </div>
+            </div>
           </div>
-          <div style="margin-top:2rem;display:flex;flex-direction:column;gap:.5rem;width:100%;padding:0 2rem;position:relative;z-index:1;">
-            <div style="background:rgba(109,177,191,.1);border:1px solid rgba(109,177,191,.2);border-radius:8px;padding:.6rem 1rem;color:rgba(255,255,255,.85);font-size:.82rem;display:flex;align-items:center;gap:.6rem;">
-              <span>⚓</span> Master Mariner (FG)
-            </div>
-            <div style="background:rgba(109,177,191,.1);border:1px solid rgba(109,177,191,.2);border-radius:8px;padding:.6rem 1rem;color:rgba(255,255,255,.85);font-size:.82rem;display:flex;align-items:center;gap:.6rem;">
-              <span>⚖️</span> LMAA / DIAC / ICA Arbitrator
-            </div>
-            <div style="background:rgba(109,177,191,.1);border:1px solid rgba(109,177,191,.2);border-radius:8px;padding:.6rem 1rem;color:rgba(255,255,255,.85);font-size:.82rem;display:flex;align-items:center;gap:.6rem;">
-              <span>🎓</span> Chartered Arbitrator (CIArb)
-            </div>
-          </div>
-          <p style="color:rgba(255,255,255,.4);font-size:.72rem;margin-top:1.5rem;position:relative;z-index:1;">Photo coming soon</p>
         </div>
       </div>
 

@@ -310,14 +310,10 @@ require_once 'includes/header.php';
       <!-- Right: profile visual card -->
       <div class="why-visual" data-animate="fade-left">
         <div class="why-image-wrap">
-          <div class="why-image-placeholder">
-            <div class="avatar-lg" aria-label="Capt. A.K. Srivastava">AKS</div>
-            <p style="color:rgba(255,255,255,0.8); font-family:var(--font-serif); font-size:1.15rem; font-weight:600; margin:0 0 0.4rem;">
-              Capt. A.K. Srivastava
-            </p>
-            <p style="color:rgba(255,255,255,0.5); font-size:0.8rem; margin:0;">
-              Master Mariner &bull; Maritime Arbitrator
-            </p>
+          <img src="<?= asset('images/maritime-advisory.jpg') ?>" alt="Maritime Legal & Arbitration Advisory Boardroom" loading="lazy">
+          <div class="why-image-overlay">
+            <h3 style="font-family:var(--font-serif); font-size:1.35rem; margin-bottom:0.25rem;">Capt. A.K. Srivastava</h3>
+            <p style="font-size:0.85rem; color:rgba(255,255,255,0.8);">Master Mariner &bull; Maritime Arbitrator &amp; Legal Advisor</p>
           </div>
         </div>
 
@@ -479,7 +475,7 @@ require_once 'includes/header.php';
     <div class="blog-grid">
       <?php foreach ($latestPosts as $post) : ?>
       <article class="blog-card" data-animate="fade-up">
-        <a href="<?= asset('pages/blog-post.php?slug=' . clean($post['slug'])) ?>"
+        <a href="<?= asset('pages/blog-detail.php?slug=' . clean($post['slug'])) ?>"
            class="blog-card-image"
            aria-label="<?= clean($post['title']) ?>">
           <?php if (!empty($post['featured_image'])) : ?>
@@ -504,7 +500,7 @@ require_once 'includes/header.php';
             </time>
           </div>
           <h3>
-            <a href="<?= asset('pages/blog-post.php?slug=' . clean($post['slug'])) ?>">
+            <a href="<?= asset('pages/blog-detail.php?slug=' . clean($post['slug'])) ?>">
               <?= clean($post['title']) ?>
             </a>
           </h3>
@@ -515,7 +511,7 @@ require_once 'includes/header.php';
 
         <footer class="blog-card-footer">
           <span><?= clean($post['author_name'] ?? 'Capt. A.K. Srivastava') ?></span>
-          <a href="<?= asset('pages/blog-post.php?slug=' . clean($post['slug'])) ?>"
+          <a href="<?= asset('pages/blog-detail.php?slug=' . clean($post['slug'])) ?>"
              class="blog-read-more" aria-label="Read <?= clean($post['title']) ?>">
             Read →
           </a>
@@ -540,7 +536,92 @@ require_once 'includes/header.php';
 
 
 <!-- ================================================================
-     SECTION 8 — CALL TO ACTION
+     SECTION 8 — CONSULTATION & INQUIRY FORM
+     ================================================================ -->
+<section class="section" id="consultation" style="background:var(--off-white);" aria-labelledby="consult-heading">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info-card">
+        <h3>Request a Consultation</h3>
+        <p>Direct, confidential maritime legal and arbitration advisory across Dubai, London, Singapore, and Mumbai.</p>
+        <div class="contact-detail">
+          <div class="contact-detail-icon">✉</div>
+          <div class="contact-detail-body">
+            <div class="label">Official Email</div>
+            <div class="val"><a href="mailto:arbitration@captsri.com" style="color:#fff;">arbitration@captsri.com</a></div>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-detail-icon">⚓</div>
+          <div class="contact-detail-body">
+            <div class="label">Practice Areas</div>
+            <div class="val">Maritime Arbitration, Mediation &amp; Marine Claims</div>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-detail-icon">🌍</div>
+          <div class="contact-detail-body">
+            <div class="label">Jurisdictions</div>
+            <div class="val">LMAA &bull; DIAC &bull; SCMA &bull; ICA</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-card">
+        <span class="eyebrow">Free 1:1 Advisory</span>
+        <h3 id="consult-heading" style="margin-bottom:.5rem;">Book Your Maritime Consultation</h3>
+        <p style="font-size:.9rem;margin-bottom:1.5rem;">Share your shipping dispute or claims inquiry below and our office will respond promptly.</p>
+        <div id="formMsg" class="alert" style="display:none;"></div>
+        <form id="contactForm" action="<?= asset('pages/contact.php') ?>" method="POST">
+          <?= csrfField() ?>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Full Name *</label>
+              <input type="text" name="name" class="form-control" required placeholder="Capt. / Mr. / Ms. Full Name">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Email Address *</label>
+              <input type="email" name="email" class="form-control" required placeholder="name@company.com">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Phone / WhatsApp</label>
+              <input type="text" name="phone" class="form-control" placeholder="+971 / +44 / +65 ...">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Company / Organization</label>
+              <input type="text" name="company" class="form-control" placeholder="Shipowner / Law Firm / P&amp;I">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Service Required</label>
+              <select name="service_type" class="form-control">
+                <option value="Free 1:1 Consultation">Free 1:1 Maritime Advisory Consultation</option>
+                <option value="Maritime Arbitration">Maritime &amp; Shipping Arbitration</option>
+                <option value="Mediation & ADR">Maritime Mediation &amp; ADR</option>
+                <option value="Marine Claims Advisory">Marine Claims &amp; Shipping Advisory</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Subject *</label>
+              <input type="text" name="subject" class="form-control" required placeholder="Charter party / Cargo / Demurrage">
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Case Overview *</label>
+            <textarea name="message" class="form-control" required placeholder="Briefly describe your dispute, governing rules, or advisory need..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg">Submit Consultation Request</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     SECTION 9 — CALL TO ACTION
      ================================================================ -->
 <section class="section cta-section" aria-labelledby="cta-heading">
   <div class="container">

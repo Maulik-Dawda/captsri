@@ -8,12 +8,17 @@
 
   function updateNavbar() {
     if (!navbar) return;
-    if (window.scrollY > 50) {
+    if (!isHome) {
+      navbar.classList.add('scrolled');
+      navbar.classList.remove('transparent');
+      return;
+    }
+    if (window.scrollY > 40) {
       navbar.classList.add('scrolled');
       navbar.classList.remove('transparent');
     } else {
       navbar.classList.remove('scrolled');
-      if (isHome) navbar.classList.add('transparent');
+      navbar.classList.add('transparent');
     }
   }
 
