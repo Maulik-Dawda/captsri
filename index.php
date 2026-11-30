@@ -1,0 +1,571 @@
+<?php
+/**
+ * CaptSri — Homepage
+ * Capt. A.K. Srivastava | Maritime Arbitration, Mediation & Shipping Advisory
+ */
+$isHome = true;
+require_once 'includes/header.php';
+?>
+
+<!-- ================================================================
+     SECTION 1 — HERO
+     ================================================================ -->
+<section class="hero" aria-label="Hero">
+  <div class="hero-bg-pattern" aria-hidden="true"></div>
+  <div class="hero-glow"  aria-hidden="true"></div>
+  <div class="hero-glow-2" aria-hidden="true"></div>
+
+  <div class="container">
+    <div class="hero-content">
+
+      <!-- Left column: text -->
+      <div class="hero-text" data-animate="fade-up">
+        <div class="badge">
+          <span>⚓</span>
+          <span>Your Arbitration Edge</span>
+        </div>
+
+        <h1>
+          Navigating Complex Maritime Disputes with
+          <span class="highlight">50+ Years</span> of Expertise
+        </h1>
+
+        <p class="lead">
+          Capt. A.K. Srivastava — Master Mariner &amp; seasoned maritime arbitrator —
+          brings decades of hands-on seafaring and dispute-resolution experience to
+          every case, across LMAA, DIAC, ICA and SCMA forums.
+        </p>
+
+        <div class="hero-actions">
+          <a href="<?= asset('pages/contact.php') ?>" class="btn btn-secondary btn-lg">
+            Book Free Consultation
+          </a>
+          <a href="<?= asset('pages/services.php') ?>" class="btn btn-outline-white btn-lg">
+            Explore Services
+          </a>
+        </div>
+
+        <!-- Stats -->
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="num">50+</span>
+            <span class="label">Years Experience</span>
+          </div>
+          <div class="hero-stat">
+            <span class="num">500+</span>
+            <span class="label">Cases Resolved</span>
+          </div>
+          <div class="hero-stat">
+            <span class="num">4</span>
+            <span class="label">Global Hubs</span>
+          </div>
+        </div>
+      </div><!-- /.hero-text -->
+
+      <!-- Right column: floating profile card -->
+      <div class="hero-visual" data-animate="fade-left">
+        <div class="hero-card">
+          <div class="hero-card-avatar" aria-hidden="true">AKS</div>
+          <h3>Capt. A.K. Srivastava</h3>
+          <p class="title">Master Mariner &bull; Maritime Arbitrator</p>
+
+          <div class="hero-card-services" role="list">
+            <div class="service-pill" role="listitem">
+              <span class="dot" aria-hidden="true"></span>
+              Maritime Arbitration (LMAA / DIAC / ICA)
+            </div>
+            <div class="service-pill" role="listitem">
+              <span class="dot" aria-hidden="true"></span>
+              Mediation &amp; Alternative Dispute Resolution
+            </div>
+            <div class="service-pill" role="listitem">
+              <span class="dot" aria-hidden="true"></span>
+              Marine Claims &amp; Shipping Advisory
+            </div>
+            <div class="service-pill" role="listitem">
+              <span class="dot" aria-hidden="true"></span>
+              Charter Party &amp; Cargo Dispute Expertise
+            </div>
+          </div>
+
+          <a href="<?= asset('pages/service-consultation.php') ?>" class="hero-card-cta">
+            Request a Free Consultation →
+          </a>
+        </div>
+      </div><!-- /.hero-visual -->
+
+    </div><!-- /.hero-content -->
+  </div>
+
+  <!-- Scroll cue -->
+  <div class="scroll-indicator" aria-hidden="true">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+         stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 5v14M5 12l7 7 7-7"/>
+    </svg>
+    <span>Scroll</span>
+  </div>
+</section>
+
+
+<!-- ================================================================
+     SECTION 2 — TRUST BAR
+     ================================================================ -->
+<section class="trust-bar" aria-label="Credentials">
+  <div class="container">
+    <div class="trust-bar-inner">
+
+      <div class="trust-item">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+             fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+        </svg>
+        <span>LMAA Arbitrator</span>
+      </div>
+
+      <div class="trust-divider" aria-hidden="true"></div>
+
+      <div class="trust-item">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+             fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/>
+        </svg>
+        <span>DIAC Registered</span>
+      </div>
+
+      <div class="trust-divider" aria-hidden="true"></div>
+
+      <div class="trust-item">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+             fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+        </svg>
+        <span>ICA Panelist</span>
+      </div>
+
+      <div class="trust-divider" aria-hidden="true"></div>
+
+      <div class="trust-item">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+             fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M3 17l4-8 4 4 4-6 4 10"/><path d="M3 21h18"/>
+        </svg>
+        <span>Master Mariner</span>
+      </div>
+
+      <div class="trust-divider" aria-hidden="true"></div>
+
+      <div class="trust-item">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+             fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>
+        </svg>
+        <span>50+ Years</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================================
+     SECTION 3 — SERVICES
+     ================================================================ -->
+<section class="section services-section" id="services" aria-labelledby="services-heading">
+  <div class="container">
+    <header class="section-header" data-animate="fade-up">
+      <span class="eyebrow">What We Do</span>
+      <h2 id="services-heading">Maritime Legal &amp; Advisory Services</h2>
+      <p>
+        Comprehensive dispute resolution and advisory services tailored to the
+        unique complexities of the maritime and shipping industry.
+      </p>
+    </header>
+
+    <div class="services-grid">
+
+      <!-- Card 1 -->
+      <article class="service-card" data-animate="fade-up" data-delay="0">
+        <div class="service-icon" aria-hidden="true">⚖️</div>
+        <h3>Maritime Arbitration</h3>
+        <p>
+          Expert arbitration across LMAA, DIAC, ICA and SCMA forums for charter
+          party disputes, cargo claims, demurrage, marine insurance conflicts and
+          all shipping-related matters.
+        </p>
+        <a href="<?= asset('pages/service-arbitration.php') ?>" class="service-link">
+          Learn More
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+               fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </a>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="service-card" data-animate="fade-up" data-delay="100">
+        <div class="service-icon" aria-hidden="true">🤝</div>
+        <h3>Mediation &amp; ADR</h3>
+        <p>
+          Confidential, cost-effective mediation and alternative dispute resolution
+          services that preserve commercial relationships while achieving durable
+          settlements for all parties.
+        </p>
+        <a href="<?= asset('pages/service-mediation.php') ?>" class="service-link">
+          Learn More
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+               fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </a>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="service-card" data-animate="fade-up" data-delay="200">
+        <div class="service-icon" aria-hidden="true">📋</div>
+        <h3>Marine Claims Advisory</h3>
+        <p>
+          Independent evaluation, claims preparation and strategic advisory for
+          cargo damage, grounding, collision, P&amp;I and H&amp;M matters — bringing
+          decades of operational sea experience to every assessment.
+        </p>
+        <a href="<?= asset('pages/service-claims.php') ?>" class="service-link">
+          Learn More
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24"
+               fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================================
+     SECTION 4 — WHY CHOOSE US
+     ================================================================ -->
+<section class="section why-section" id="why-us" aria-labelledby="why-heading">
+  <div class="container">
+    <div class="why-grid">
+
+      <!-- Left: features list -->
+      <div data-animate="fade-right">
+        <header class="section-header" style="text-align:left; margin-bottom:2.5rem;">
+          <span class="eyebrow">Why Choose Us</span>
+          <h2 id="why-heading">The Right Partner for Maritime Disputes</h2>
+        </header>
+
+        <ul class="why-features">
+
+          <li class="why-feature">
+            <div class="why-feature-icon" aria-hidden="true">🌐</div>
+            <div class="why-feature-body">
+              <h4>Global Reach</h4>
+              <p>Operating across four key maritime hubs — Dubai, London, Singapore and
+                 Mumbai — we bring truly international arbitration experience to every case.</p>
+            </div>
+          </li>
+
+          <li class="why-feature">
+            <div class="why-feature-icon" aria-hidden="true">🔒</div>
+            <div class="why-feature-body">
+              <h4>Neutral &amp; Confidential</h4>
+              <p>Strictly neutral and bound by confidentiality, ensuring all proceedings
+                 and outcomes remain private and protected from commercial exposure.</p>
+            </div>
+          </li>
+
+          <li class="why-feature">
+            <div class="why-feature-icon" aria-hidden="true">📈</div>
+            <div class="why-feature-body">
+              <h4>Proven Track Record</h4>
+              <p>Over 500 successfully resolved maritime disputes spanning 50+ years —
+                 a reputation built on consistent outcomes and professional integrity.</p>
+            </div>
+          </li>
+
+          <li class="why-feature">
+            <div class="why-feature-icon" aria-hidden="true">💡</div>
+            <div class="why-feature-body">
+              <h4>Cost-Effective</h4>
+              <p>Efficient case management and practical dispute strategies that
+                 reduce time-to-resolution and minimise legal costs for all parties.</p>
+            </div>
+          </li>
+
+          <li class="why-feature">
+            <div class="why-feature-icon" aria-hidden="true">⚓</div>
+            <div class="why-feature-body">
+              <h4>Industry Expertise</h4>
+              <p>As a retired Master Mariner, Capt. Sri brings unmatched operational
+                 insight that no purely legal practitioner can replicate.</p>
+            </div>
+          </li>
+
+        </ul>
+      </div>
+
+      <!-- Right: profile visual card -->
+      <div class="why-visual" data-animate="fade-left">
+        <div class="why-image-wrap">
+          <div class="why-image-placeholder">
+            <div class="avatar-lg" aria-label="Capt. A.K. Srivastava">AKS</div>
+            <p style="color:rgba(255,255,255,0.8); font-family:var(--font-serif); font-size:1.15rem; font-weight:600; margin:0 0 0.4rem;">
+              Capt. A.K. Srivastava
+            </p>
+            <p style="color:rgba(255,255,255,0.5); font-size:0.8rem; margin:0;">
+              Master Mariner &bull; Maritime Arbitrator
+            </p>
+          </div>
+        </div>
+
+        <div class="why-badge" aria-label="50+ Years of Maritime Experience">
+          <div>
+            <span class="num">50+</span>
+            <span class="label">Years Experience</span>
+          </div>
+          <span aria-hidden="true" style="font-size:1.5rem;">⚓</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================================
+     SECTION 5 — PROCESS (dark background)
+     ================================================================ -->
+<section class="section process-section" id="process" aria-labelledby="process-heading">
+  <div class="container">
+    <header class="section-header" data-animate="fade-up">
+      <span class="eyebrow">How It Works</span>
+      <h2 id="process-heading">Our Dispute Resolution Process</h2>
+      <p>A structured, transparent four-step approach that keeps parties informed
+         and proceedings on track from first contact to final award.</p>
+    </header>
+
+    <div class="process-grid" role="list">
+
+      <div class="process-step" role="listitem" data-animate="fade-up" data-delay="0">
+        <div class="step-icon" aria-hidden="true">💬</div>
+        <span class="step-num" aria-hidden="true">01</span>
+        <h4>Initial Consultation</h4>
+        <p>A confidential review of your dispute, documents and objectives to assess
+           the most effective path to resolution.</p>
+      </div>
+
+      <div class="process-step" role="listitem" data-animate="fade-up" data-delay="100">
+        <div class="step-icon" aria-hidden="true">🔍</div>
+        <span class="step-num" aria-hidden="true">02</span>
+        <h4>Case Assessment</h4>
+        <p>Detailed evaluation of merits, applicable law, forum selection and
+           evidentiary strengths to build a clear picture of your position.</p>
+      </div>
+
+      <div class="process-step" role="listitem" data-animate="fade-up" data-delay="200">
+        <div class="step-icon" aria-hidden="true">📐</div>
+        <span class="step-num" aria-hidden="true">03</span>
+        <h4>Strategy &amp; Planning</h4>
+        <p>Crafting a bespoke resolution strategy — arbitration, mediation or ADR —
+           aligned with your commercial and legal priorities.</p>
+      </div>
+
+      <div class="process-step" role="listitem" data-animate="fade-up" data-delay="300">
+        <div class="step-icon" aria-hidden="true">✅</div>
+        <span class="step-num" aria-hidden="true">04</span>
+        <h4>Resolution</h4>
+        <p>Conducting proceedings with impartiality and rigour, culminating in a
+           binding award or mediated settlement that holds up globally.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================================
+     SECTION 6 — TESTIMONIALS
+     ================================================================ -->
+<section class="section testimonials-section" id="testimonials" aria-labelledby="testimonials-heading">
+  <div class="container">
+    <header class="section-header" data-animate="fade-up">
+      <span class="eyebrow">Client Testimonials</span>
+      <h2 id="testimonials-heading">Trusted by the Maritime Industry</h2>
+      <p>Hear from shipowners, charterers and P&amp;I clubs who have worked with Capt. Sri.</p>
+    </header>
+
+    <div class="testimonials-grid">
+
+      <!-- Testimonial 1 -->
+      <article class="testimonial-card" data-animate="fade-up" data-delay="0">
+        <div class="testimonial-stars" aria-label="5 out of 5 stars">
+          <span aria-hidden="true">★★★★★</span>
+        </div>
+        <p>
+          "Capt. Sri's maritime expertise and calm authority transformed a complex
+           demurrage dispute into a swift, equitable settlement. His operational
+           background gave him an edge that pure lawyers simply cannot match."
+        </p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar" aria-hidden="true">RM</div>
+          <div>
+            <div class="name">Rajan Mehta</div>
+            <div class="role">Operations Director, Oceanic Carriers Ltd.</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Testimonial 2 -->
+      <article class="testimonial-card" data-animate="fade-up" data-delay="100">
+        <div class="testimonial-stars" aria-label="5 out of 5 stars">
+          <span aria-hidden="true">★★★★★</span>
+        </div>
+        <p>
+          "We engaged Capt. Sri for a high-value cargo contamination claim. His
+           technical knowledge of vessel operations and cargo handling was pivotal
+           in securing a favourable outcome at DIAC within a remarkably short timeline."
+        </p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar" aria-hidden="true">SL</div>
+          <div>
+            <div class="name">Sophie Laurent</div>
+            <div class="role">P&amp;I Claims Manager, Europa Marine Group</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Testimonial 3 -->
+      <article class="testimonial-card" data-animate="fade-up" data-delay="200">
+        <div class="testimonial-stars" aria-label="5 out of 5 stars">
+          <span aria-hidden="true">★★★★★</span>
+        </div>
+        <p>
+          "Outstanding professionalism and deep knowledge of LMAA procedures. Capt.
+           Sri guided us through a challenging off-hire dispute with clarity and
+           precision. We would not hesitate to appoint him again."
+        </p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar" aria-hidden="true">AK</div>
+          <div>
+            <div class="name">Arvind Kapoor</div>
+            <div class="role">Legal Counsel, IndoShip Holdings Pte Ltd</div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================================
+     SECTION 7 — BLOG PREVIEW
+     ================================================================ -->
+<section class="section" id="blog" aria-labelledby="blog-heading">
+  <div class="container">
+    <header class="section-header" data-animate="fade-up">
+      <span class="eyebrow">Insights &amp; Analysis</span>
+      <h2 id="blog-heading">Latest from the Maritime Desk</h2>
+      <p>Perspectives on maritime law, arbitration trends and shipping disputes
+         from Capt. A.K. Srivastava.</p>
+    </header>
+
+    <?php
+    $latestPosts = getLatestPosts(3);
+    if (!empty($latestPosts)) : ?>
+    <div class="blog-grid">
+      <?php foreach ($latestPosts as $post) : ?>
+      <article class="blog-card" data-animate="fade-up">
+        <a href="<?= asset('pages/blog-post.php?slug=' . clean($post['slug'])) ?>"
+           class="blog-card-image"
+           aria-label="<?= clean($post['title']) ?>">
+          <?php if (!empty($post['featured_image'])) : ?>
+            <img src="<?= asset('uploads/blog/' . clean($post['featured_image'])) ?>"
+                 alt="<?= clean($post['title']) ?>"
+                 loading="lazy">
+          <?php else : ?>
+            <span class="blog-card-image-placeholder" aria-hidden="true">⚓</span>
+          <?php endif; ?>
+        </a>
+
+        <div class="blog-card-body">
+          <div class="blog-card-meta">
+            <?php if (!empty($post['category_name'])) : ?>
+              <span class="blog-category-badge">
+                <?= clean($post['category_name']) ?>
+              </span>
+            <?php endif; ?>
+            <time class="blog-date"
+                  datetime="<?= date('Y-m-d', strtotime($post['published_at'])) ?>">
+              <?= formatDate($post['published_at']) ?>
+            </time>
+          </div>
+          <h3>
+            <a href="<?= asset('pages/blog-post.php?slug=' . clean($post['slug'])) ?>">
+              <?= clean($post['title']) ?>
+            </a>
+          </h3>
+          <?php if (!empty($post['excerpt'])) : ?>
+            <p><?= clean($post['excerpt']) ?></p>
+          <?php endif; ?>
+        </div>
+
+        <footer class="blog-card-footer">
+          <span><?= clean($post['author_name'] ?? 'Capt. A.K. Srivastava') ?></span>
+          <a href="<?= asset('pages/blog-post.php?slug=' . clean($post['slug'])) ?>"
+             class="blog-read-more" aria-label="Read <?= clean($post['title']) ?>">
+            Read →
+          </a>
+        </footer>
+      </article>
+      <?php endforeach; ?>
+    </div>
+
+    <?php else : ?>
+    <p class="text-center" style="color:var(--gray-400); text-align:center; padding:3rem 0;">
+      Insights and articles coming soon. Check back shortly.
+    </p>
+    <?php endif; ?>
+
+    <div style="text-align:center; margin-top:3rem;" data-animate="fade-up">
+      <a href="<?= asset('pages/blog.php') ?>" class="btn btn-outline btn-lg">
+        View All Articles
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================================
+     SECTION 8 — CALL TO ACTION
+     ================================================================ -->
+<section class="section cta-section" aria-labelledby="cta-heading">
+  <div class="container">
+    <div class="cta-inner" data-animate="fade-up">
+      <span class="eyebrow" style="color:var(--primary-light);
+            background:rgba(109,177,191,0.15); border-color:rgba(109,177,191,0.3);">
+        Get Started Today
+      </span>
+      <h2 id="cta-heading">Ready to Resolve Your Maritime Dispute?</h2>
+      <p>
+        Whether you face an urgent charter party dispute, a cargo claim or a complex
+        multi-party arbitration, Capt. Sri is ready to guide you to resolution.
+        Start with a no-obligation free consultation.
+      </p>
+      <div class="cta-actions">
+        <a href="<?= asset('pages/contact.php') ?>" class="btn btn-secondary btn-lg">
+          Book Free Consultation
+        </a>
+        <a href="<?= asset('pages/services.php') ?>" class="btn btn-outline-white btn-lg">
+          Explore All Services
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<?php require_once 'includes/footer.php'; ?>

@@ -1,0 +1,26 @@
+# Ignore uploaded files & local config
+uploads/blog/*
+!uploads/blog/.gitkeep
+
+# Local config overrides
+config/local.php
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+*~
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# PHP vendor (if using Composer)
+vendor/
+composer.lock
+
+# Node (if added later)
+node_modules/
+package-lock.json
