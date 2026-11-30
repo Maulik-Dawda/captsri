@@ -21,7 +21,7 @@ require_once 'includes/header.php';
       <!-- Left column: text -->
       <div class="hero-text" data-animate="fade-up">
         <div class="badge">
-          <span>⚓</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="5" r="3"/><line x1="12" y1="22" x2="12" y2="8"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/></svg>
           <span>Your Arbitration Edge</span>
         </div>
 
@@ -186,7 +186,12 @@ require_once 'includes/header.php';
 
       <!-- Card 1 -->
       <article class="service-card" data-animate="fade-up" data-delay="0">
-        <div class="service-icon" aria-hidden="true">⚖️</div>
+        <div class="service-card-media">
+          <img src="<?= asset('images/maritime-arbitration.jpg') ?>" alt="Maritime Arbitration Chamber" loading="lazy">
+        </div>
+        <div class="service-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M12 3v18"/><path d="M5 7h14"/><path d="M5 7l-2 6h4l-2-6z"/><path d="M19 7l-2 6h4l-2-6z"/><path d="M8 21h8"/></svg>
+        </div>
         <h3>Maritime Arbitration</h3>
         <p>
           Expert arbitration across LMAA, DIAC, ICA and SCMA forums for charter
@@ -204,7 +209,12 @@ require_once 'includes/header.php';
 
       <!-- Card 2 -->
       <article class="service-card" data-animate="fade-up" data-delay="100">
-        <div class="service-icon" aria-hidden="true">🤝</div>
+        <div class="service-card-media">
+          <img src="<?= asset('images/maritime-advisory.jpg') ?>" alt="Maritime Mediation &amp; Legal Advisory" loading="lazy">
+        </div>
+        <div class="service-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
         <h3>Mediation &amp; ADR</h3>
         <p>
           Confidential, cost-effective mediation and alternative dispute resolution
@@ -222,7 +232,12 @@ require_once 'includes/header.php';
 
       <!-- Card 3 -->
       <article class="service-card" data-animate="fade-up" data-delay="200">
-        <div class="service-icon" aria-hidden="true">📋</div>
+        <div class="service-card-media">
+          <img src="<?= asset('images/marine-claims.jpg') ?>" alt="Marine Claims &amp; Commercial Shipping" loading="lazy">
+        </div>
+        <div class="service-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+        </div>
         <h3>Marine Claims Advisory</h3>
         <p>
           Independent evaluation, claims preparation and strategic advisory for
@@ -260,7 +275,7 @@ require_once 'includes/header.php';
         <ul class="why-features">
 
           <li class="why-feature">
-            <div class="why-feature-icon" aria-hidden="true">🌐</div>
+            <div class="why-feature-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
             <div class="why-feature-body">
               <h4>Global Reach</h4>
               <p>Operating across four key maritime hubs — Dubai, London, Singapore and
@@ -269,7 +284,7 @@ require_once 'includes/header.php';
           </li>
 
           <li class="why-feature">
-            <div class="why-feature-icon" aria-hidden="true">🔒</div>
+            <div class="why-feature-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
             <div class="why-feature-body">
               <h4>Neutral &amp; Confidential</h4>
               <p>Strictly neutral and bound by confidentiality, ensuring all proceedings
@@ -278,7 +293,7 @@ require_once 'includes/header.php';
           </li>
 
           <li class="why-feature">
-            <div class="why-feature-icon" aria-hidden="true">📈</div>
+            <div class="why-feature-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
             <div class="why-feature-body">
               <h4>Proven Track Record</h4>
               <p>Over 500 successfully resolved maritime disputes spanning 50+ years —
@@ -287,7 +302,7 @@ require_once 'includes/header.php';
           </li>
 
           <li class="why-feature">
-            <div class="why-feature-icon" aria-hidden="true">💡</div>
+            <div class="why-feature-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
             <div class="why-feature-body">
               <h4>Cost-Effective</h4>
               <p>Efficient case management and practical dispute strategies that
@@ -296,7 +311,7 @@ require_once 'includes/header.php';
           </li>
 
           <li class="why-feature">
-            <div class="why-feature-icon" aria-hidden="true">⚓</div>
+            <div class="why-feature-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="5" r="3"/><line x1="12" y1="22" x2="12" y2="8"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/></svg></div>
             <div class="why-feature-body">
               <h4>Industry Expertise</h4>
               <p>As a retired Master Mariner, Capt. Sri brings unmatched operational
@@ -322,7 +337,7 @@ require_once 'includes/header.php';
             <span class="num">50+</span>
             <span class="label">Years Experience</span>
           </div>
-          <span aria-hidden="true" style="font-size:1.5rem;">⚓</span>
+          <span aria-hidden="true" style="color:var(--primary-dark);display:flex;align-items:center;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="5" r="3"/><line x1="12" y1="22" x2="12" y2="8"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/></svg></span>
         </div>
       </div>
 
@@ -346,7 +361,7 @@ require_once 'includes/header.php';
     <div class="process-grid" role="list">
 
       <div class="process-step" role="listitem" data-animate="fade-up" data-delay="0">
-        <div class="step-icon" aria-hidden="true">💬</div>
+        <div class="step-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
         <span class="step-num" aria-hidden="true">01</span>
         <h4>Initial Consultation</h4>
         <p>A confidential review of your dispute, documents and objectives to assess
@@ -354,7 +369,7 @@ require_once 'includes/header.php';
       </div>
 
       <div class="process-step" role="listitem" data-animate="fade-up" data-delay="100">
-        <div class="step-icon" aria-hidden="true">🔍</div>
+        <div class="step-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
         <span class="step-num" aria-hidden="true">02</span>
         <h4>Case Assessment</h4>
         <p>Detailed evaluation of merits, applicable law, forum selection and
@@ -362,7 +377,7 @@ require_once 'includes/header.php';
       </div>
 
       <div class="process-step" role="listitem" data-animate="fade-up" data-delay="200">
-        <div class="step-icon" aria-hidden="true">📐</div>
+        <div class="step-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg></div>
         <span class="step-num" aria-hidden="true">03</span>
         <h4>Strategy &amp; Planning</h4>
         <p>Crafting a bespoke resolution strategy — arbitration, mediation or ADR —
@@ -370,7 +385,7 @@ require_once 'includes/header.php';
       </div>
 
       <div class="process-step" role="listitem" data-animate="fade-up" data-delay="300">
-        <div class="step-icon" aria-hidden="true">✅</div>
+        <div class="step-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
         <span class="step-num" aria-hidden="true">04</span>
         <h4>Resolution</h4>
         <p>Conducting proceedings with impartiality and rigour, culminating in a
@@ -545,21 +560,21 @@ require_once 'includes/header.php';
         <h3>Request a Consultation</h3>
         <p>Direct, confidential maritime legal and arbitration advisory across Dubai, London, Singapore, and Mumbai.</p>
         <div class="contact-detail">
-          <div class="contact-detail-icon">✉</div>
+          <div class="contact-detail-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
           <div class="contact-detail-body">
             <div class="label">Official Email</div>
             <div class="val"><a href="mailto:arbitration@captsri.com" style="color:#fff;">arbitration@captsri.com</a></div>
           </div>
         </div>
         <div class="contact-detail">
-          <div class="contact-detail-icon">⚓</div>
+          <div class="contact-detail-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18"/><path d="M5 7h14"/><path d="M5 7l-2 6h4l-2-6z"/><path d="M19 7l-2 6h4l-2-6z"/><path d="M8 21h8"/></svg></div>
           <div class="contact-detail-body">
             <div class="label">Practice Areas</div>
             <div class="val">Maritime Arbitration, Mediation &amp; Marine Claims</div>
           </div>
         </div>
         <div class="contact-detail">
-          <div class="contact-detail-icon">🌍</div>
+          <div class="contact-detail-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
           <div class="contact-detail-body">
             <div class="label">Jurisdictions</div>
             <div class="val">LMAA &bull; DIAC &bull; SCMA &bull; ICA</div>

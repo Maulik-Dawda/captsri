@@ -75,7 +75,7 @@ require_once '../includes/header.php';
         <p>Available across international maritime time zones for urgent casualty, charter party, and arbitration matters.</p>
 
         <div class="contact-detail">
-          <div class="contact-detail-icon">✉</div>
+          <div class="contact-detail-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
           <div class="contact-detail-body">
             <div class="label">Email</div>
             <div class="val"><a href="mailto:info@captsri.com" style="color:rgba(255,255,255,.9);">info@captsri.com</a></div>
@@ -83,7 +83,7 @@ require_once '../includes/header.php';
         </div>
 
         <div class="contact-detail">
-          <div class="contact-detail-icon">🌍</div>
+          <div class="contact-detail-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
           <div class="contact-detail-body">
             <div class="label">Global Hubs</div>
             <div class="val">Dubai (UAE) &bull; London (UK) &bull; Singapore &bull; Mumbai (India)</div>
@@ -91,7 +91,7 @@ require_once '../includes/header.php';
         </div>
 
         <div class="contact-detail">
-          <div class="contact-detail-icon">🕒</div>
+          <div class="contact-detail-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
           <div class="contact-detail-body">
             <div class="label">Consultation Hours</div>
             <div class="val">Monday – Saturday, 09:00 – 19:00 GST (Flexible for London &amp; Singapore)</div>
@@ -99,7 +99,7 @@ require_once '../includes/header.php';
         </div>
 
         <div class="contact-detail">
-          <div class="contact-detail-icon">⚖️</div>
+          <div class="contact-detail-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18"/><path d="M5 7h14"/><path d="M5 7l-2 6h4l-2-6z"/><path d="M19 7l-2 6h4l-2-6z"/><path d="M8 21h8"/></svg></div>
           <div class="contact-detail-body">
             <div class="label">Confidentiality</div>
             <div class="val">All initial inquiries are treated in strict confidence.</div>

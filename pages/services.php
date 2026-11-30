@@ -32,7 +32,8 @@ require_once '../includes/header.php';
 
       <!-- Card 1: Arbitration -->
       <article class="service-detail-card">
-        <div class="sdc-icon">⚖️</div>
+        <div class="sdc-media"><img src="<?= asset('images/maritime-arbitration.jpg') ?>" alt="Maritime Arbitration Chamber" loading="lazy"></div>
+        <div class="sdc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M12 3v18"/><path d="M5 7h14"/><path d="M5 7l-2 6h4l-2-6z"/><path d="M19 7l-2 6h4l-2-6z"/><path d="M8 21h8"/></svg></div>
         <div class="sdc-body">
           <h3>Maritime &amp; Shipping Arbitration</h3>
           <p>Binding, confidential and globally enforceable arbitration for the full spectrum of maritime disputes. As an accredited arbitrator across LMAA, DIAC, ICA and SCMA, Capt Sri delivers expert-led proceedings grounded in decades of seagoing and legal experience.</p>
@@ -53,7 +54,8 @@ require_once '../includes/header.php';
 
       <!-- Card 2: Mediation -->
       <article class="service-detail-card">
-        <div class="sdc-icon">🤝</div>
+        <div class="sdc-media"><img src="<?= asset('images/maritime-advisory.jpg') ?>" alt="Maritime Mediation &amp; Legal Advisory" loading="lazy"></div>
+        <div class="sdc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
         <div class="sdc-body">
           <h3>Maritime Mediation &amp; ADR</h3>
           <p>Faster, more cost-effective resolution through structured mediation and alternative dispute resolution (ADR). Preserve commercial relationships while achieving fair settlements without protracted litigation.</p>
@@ -74,7 +76,8 @@ require_once '../includes/header.php';
 
       <!-- Card 3: Claims -->
       <article class="service-detail-card">
-        <div class="sdc-icon">📋</div>
+        <div class="sdc-media"><img src="<?= asset('images/marine-claims.jpg') ?>" alt="Marine Claims &amp; Commercial Shipping" loading="lazy"></div>
+        <div class="sdc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
         <div class="sdc-body">
           <h3>Marine Claims &amp; Shipping Advisory</h3>
           <p>Independent, expert claims evaluation and strategic advisory for shipowners, charterers, cargo interests and underwriters. We build technically robust claims and defence submissions backed by real-world operational knowledge.</p>
@@ -95,7 +98,8 @@ require_once '../includes/header.php';
 
       <!-- Card 4: Consultation -->
       <article class="service-detail-card service-detail-card--accent">
-        <div class="sdc-icon">💬</div>
+        <div class="sdc-media"><img src="<?= asset('images/hero-ship.jpg') ?>" alt="Free 1:1 Maritime Advisory Consultation" loading="lazy"></div>
+        <div class="sdc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
         <div class="sdc-body">
           <h3>Free 1:1 Consultation</h3>
           <p>Not sure which route to take? Book a complimentary consultation with Capt Sri to discuss your situation confidentially. We'll help you understand your options and recommend the most effective path forward.</p>

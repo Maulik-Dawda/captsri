@@ -36,13 +36,13 @@ require_once '../includes/header.php';
             </div>
             <div style="margin-top:2rem;display:flex;flex-direction:column;gap:.5rem;width:100%;padding:0 2rem;">
               <div style="background:rgba(20,10,38,.75);border:1px solid rgba(109,177,191,.35);border-radius:8px;padding:.6rem 1rem;color:var(--white);font-size:.82rem;display:flex;align-items:center;gap:.6rem;">
-                <span>⚓</span> Master Mariner (FG)
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#6DB1BF" stroke-width="2"><circle cx="12" cy="5" r="3"/><line x1="12" y1="22" x2="12" y2="8"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/></svg> Master Mariner (FG)
               </div>
               <div style="background:rgba(20,10,38,.75);border:1px solid rgba(109,177,191,.35);border-radius:8px;padding:.6rem 1rem;color:var(--white);font-size:.82rem;display:flex;align-items:center;gap:.6rem;">
-                <span>⚖️</span> LMAA / DIAC / ICA Arbitrator
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#6DB1BF" stroke-width="2"><path d="M12 3v18"/><path d="M5 7h14"/><path d="M5 7l-2 6h4l-2-6z"/><path d="M19 7l-2 6h4l-2-6z"/><path d="M8 21h8"/></svg> LMAA / DIAC / ICA Arbitrator
               </div>
               <div style="background:rgba(20,10,38,.75);border:1px solid rgba(109,177,191,.35);border-radius:8px;padding:.6rem 1rem;color:var(--white);font-size:.82rem;display:flex;align-items:center;gap:.6rem;">
-                <span>🎓</span> Chartered Arbitrator (CIArb)
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#6DB1BF" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> Chartered Arbitrator (CIArb)
               </div>
             </div>
           </div>
