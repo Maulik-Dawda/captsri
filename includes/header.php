@@ -30,7 +30,7 @@ $isHome = ($currentPage === 'index');
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="<?= asset('css/style.css?v=2.2') ?>">
+  <link rel="stylesheet" href="<?= asset('css/style.css?v=2.3') ?>">
   <?php if (isset($extraCss)) echo $extraCss; ?>
 </head>
 <body class="<?= $isHome ? 'home-page' : '' ?>">
