@@ -1,13 +1,8 @@
 -- =====================================================
 -- CaptSri Maritime Advisory Website - Database Schema
 -- Primary: #6DB1BF | Secondary: #301A4B
+-- Note: Select your target database in phpMyAdmin before importing.
 -- =====================================================
-
-CREATE DATABASE IF NOT EXISTS `captsri_db`
-  CHARACTER SET utf8mb4
-  COLLATE utf8mb4_unicode_ci;
-
-USE `captsri_db`;
 
 -- -------------------------------------------------------
 -- TABLE: admin_users
