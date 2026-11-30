@@ -13,7 +13,24 @@ define('DB_PORT', 3306);
 // Site Configuration
 define('SITE_NAME', 'Capt Sri');
 define('SITE_TAGLINE', 'Your Arbitration Edge');
-define('SITE_URL', 'http://localhost/captsri');
+if (!defined('SITE_URL')) {
+    $isHttps = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off')
+        || (!empty($_SERVER['HTTP_X_FORWARDED_PROTO']) && $_SERVER['HTTP_X_FORWARDED_PROTO'] === 'https')
+        || (($_SERVER['SERVER_PORT'] ?? 80) == 443);
+    $scheme  = $isHttps ? 'https' : 'http';
+    $host    = $_SERVER['HTTP_HOST'] ?? 'localhost';
+    $docRoot = realpath($_SERVER['DOCUMENT_ROOT'] ?? '');
+    $appRoot = realpath(__DIR__ . '/..');
+    $basePath = '';
+    if ($docRoot && $appRoot) {
+        $docNorm = str_replace('\\', '/', $docRoot);
+        $appNorm = str_replace('\\', '/', $appRoot);
+        if (strpos($appNorm, $docNorm) === 0) {
+            $basePath = rtrim(substr($appNorm, strlen($docNorm)), '/');
+        }
+    }
+    define('SITE_URL', $scheme . '://' . $host . $basePath);
+}
 define('SITE_EMAIL', 'info@captsri.com');
 
 // Security

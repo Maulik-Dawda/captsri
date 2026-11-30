@@ -1504,6 +1504,41 @@ select.form-control { cursor: pointer; }
   margin-bottom: 1.5rem;
 }
 .blog-sidebar .sidebar-widget h4 { font-size: 1rem; margin-bottom: 1rem; }
+.blog-sidebar .sidebar-widget ul { display: flex; flex-direction: column; gap: 0.6rem; }
+.blog-sidebar .sidebar-widget ul li a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.88rem;
+  color: var(--gray-600);
+  padding: 0.35rem 0;
+  border-bottom: 1px solid var(--gray-100);
+}
+.blog-sidebar .sidebar-widget ul li a:hover { color: var(--secondary); }
+
+.mobile-menu { display: none; }
+
+.eyebrow {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--primary-dark);
+  background: rgba(109,177,191,0.12);
+  border: 1px solid rgba(109,177,191,0.3);
+  padding: 0.3rem 1rem;
+  border-radius: 100px;
+  margin-bottom: 1rem;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 2.5rem;
+  flex-wrap: wrap;
+}
 
 /* ---- RESPONSIVE ---- */
 @media (max-width: 1024px) {
