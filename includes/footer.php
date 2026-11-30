@@ -72,7 +72,7 @@
 </footer>
 
 <!-- Main JS -->
-<script src="<?= asset('js/main.js') ?>"></script>
+<script src="<?= asset('js/main.js?v=2.1') ?>"></script>
 <?php if (isset($extraJs)) echo $extraJs; ?>
 </body>
 </html>
