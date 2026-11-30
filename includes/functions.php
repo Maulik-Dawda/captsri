@@ -164,21 +164,29 @@ function asset(string $path): string {
 
 // ---- Blog Helpers ----
 function getLatestPosts(int $limit = 3): array {
-    $pdo = getDB();
-    $stmt = $pdo->prepare("
-        SELECT p.*, c.name AS category_name, c.slug AS category_slug, u.full_name AS author_name
-        FROM blog_posts p
-        LEFT JOIN blog_categories c ON c.id = p.category_id
-        LEFT JOIN admin_users u ON u.id = p.author_id
-        WHERE p.status = 'published' AND p.published_at <= NOW()
-        ORDER BY p.published_at DESC LIMIT ?
-    ");
-    $stmt->execute([$limit]);
-    return $stmt->fetchAll();
+    try {
+        $pdo = getDB();
+        $stmt = $pdo->prepare("
+            SELECT p.*, c.name AS category_name, c.slug AS category_slug, u.full_name AS author_name
+            FROM blog_posts p
+            LEFT JOIN blog_categories c ON c.id = p.category_id
+            LEFT JOIN admin_users u ON u.id = p.author_id
+            WHERE p.status = 'published' AND p.published_at <= NOW()
+            ORDER BY p.published_at DESC LIMIT ?
+        ");
+        $stmt->execute([$limit]);
+        return $stmt->fetchAll();
+    } catch (Throwable $e) {
+        return [];
+    }
 }
 
 function getCategories(): array {
-    return getDB()->query("SELECT * FROM blog_categories ORDER BY sort_order, name")->fetchAll();
+    try {
+        return getDB()->query("SELECT * FROM blog_categories ORDER BY sort_order, name")->fetchAll();
+    } catch (Throwable $e) {
+        return [];
+    }
 }
 
 function incrementViewCount(int $postId): void {

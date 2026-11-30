@@ -4,11 +4,16 @@
  * Maritime Advisory & Arbitration Services
  */
 
-define('DB_HOST', 'localhost');
-define('DB_USER', 'root');       // Change to your DB user
-define('DB_PASS', '');           // Change to your DB password
-define('DB_NAME', 'captsri_db');
-define('DB_PORT', 3306);
+// Optional local/server override (ignored by git so Hostinger credentials persist across pulls)
+if (file_exists(__DIR__ . '/local.php')) {
+    require_once __DIR__ . '/local.php';
+}
+
+if (!defined('DB_HOST')) define('DB_HOST', 'localhost');
+if (!defined('DB_USER')) define('DB_USER', 'root');       // Change to your DB user
+if (!defined('DB_PASS')) define('DB_PASS', '');           // Change to your DB password
+if (!defined('DB_NAME')) define('DB_NAME', 'captsri_db');
+if (!defined('DB_PORT')) define('DB_PORT', 3306);
 
 // Site Configuration
 define('SITE_NAME', 'Capt Sri');
@@ -54,7 +59,7 @@ function getDB() {
             ];
             $pdo = new PDO($dsn, DB_USER, DB_PASS, $options);
         } catch (PDOException $e) {
-            die(json_encode(['error' => 'Database connection failed: ' . $e->getMessage()]));
+            throw $e;
         }
     }
     return $pdo;
